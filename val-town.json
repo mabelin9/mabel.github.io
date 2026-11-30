@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "hello-world",
+  "privacy": "public",
+  "description": "A tiny hello world site",
+  "createdAt": "2026-11-04T18:28:34.100Z",
+  "sqlite": null,
+  "environmentVariables": {
+    "note": "Values aren’t included in exports. Copy them from the project’s environment variable settings.",
+    "keys": [
+      {
+        "key": "OMDB_API_KEY",
+        "description": "OMDB API key used by ratings.ts to look up movie ratings server-side."
+      }
+    ],
+    "groups": []
+  },
+  "branches": [
+    {
+      "name": "main",
+      "version": 716,
+      "files": [
+        {
+          "path": "main.tsx",
+          "type": "http",
+          "url": "https://Nomi--01a1a7d1e90f702ba418a145be2b691b.web.val.run",
+          "customDomains": []
+        },
+        {
+          "path": "script.js",
+          "type": "script"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cat breed search">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet">
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+
+    <title>Cat Search | Mabelin Zambrano</title>
+
+    <!-- import the webpage's stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- reference the webpage's favicon. note: currently only svg is supported in val town files -->
+    <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
+
+    <!-- import the webpage's javascript file -->
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">About me</a>
+      <nav class="brand" aria-label="Main navigation">
+        <a href="Clock.html"> Clock </a>
+        <a href="API.html" aria-current="page"> API </a>
+      </nav>
+    </header>
+
+    <nav class="section-nav" aria-label="Sections on this page">
+      <a href="#movies"> Movies </a>
+      <a href="#cats"> Cat search </a>
+    </nav>
+    <main id="top">
+      <div class="hero">
+        <p class="eyebrow">API playground</p>
+        <h1>Cat <span>search</span></h1>
+        <p class="hero-copy">
+          Type a breed and press Enter — a photo and the details come back from
+          The Cat API.
+        </p>
+      </div>
+
+      <section id="movies" class="section-grid"
+        aria-labelledby="movies-heading">
+        <div>
+          <p class="section-label">01 / Movies</p>
+          <h2 id="movies-heading">Movie search</h2>
+          <p class="section-copy">
+            A few horror movies I'd recommend, or search for any movie by
+            title. Data comes live from OMDb.
+          </p>
+        </div>
+        <div class="prompt-card">
+          <form id="movie-form" class="search-form" role="search">
+            <label class="visually-hidden" for="movie-search">Search
+              movies</label>
+            <input id="movie-search" type="search" name="search"
+              placeholder="Search a movie title…" autocomplete="off">
+            <button type="submit">Search</button>
+          </form>
+          <p id="movie-status" class="search-status" role="status"
+            aria-live="polite"></p>
+          <div id="Movie-Obsession" class="movie-grid"></div>
+        </div>
+      </section>
+
+      <section id="cats" class="section-grid" aria-labelledby="cats-heading">
+        <div>
+          <p class="section-label">02 / Cat search</p>
+          <h2 id="cats-heading">Find a breed</h2>
+          <p class="section-copy">
+            Try siamese, bengal, maine coon or ragdoll.
+          </p>
+        </div>
+        <div class="prompt-card">
+          <form id="cat-form" class="search-form" role="search">
+            <label class="visually-hidden"
+              for="search">Search cat breeds</label>
+            <input id="search" type="search" name="search"
+              placeholder="Search a cat breed…" autocomplete="off">
+            <button type="submit">Search</button>
+          </form>
+          <p id="cat-status" class="search-status" role="status"
+            aria-live="polite"></p>
+          <div id="searchCats" class="cat-grid"></div>
+        </div>
+      </section>
+
+      <section id="about-api" class="section-grid"
+        aria-labelledby="about-api-heading">
+        <div>
+          <p class="section-label">03 / How it works</p>
+          <h2 id="about-api-heading">Under the hood</h2>
+          <p class="section-copy">
+            This page calls two public APIs straight from the browser: OMDb for
+            movies and The Cat API for breeds and photos.
+          </p>
+        </div>
+        <div class="prompt-card">
+          <ul class="api-list">
+            <li><code>api.thecatapi.com/v1/breeds/search</code></li>
+            <li><code>www.omdbapi.com</code></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Thanks for stopping by.</p>
+    </footer>
+
+    <script src="https://esm.town/v/std/catch"></script>
+  </body>
+</html>
